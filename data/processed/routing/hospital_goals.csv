@@ -1,0 +1,78 @@
+graph,city,osm_id,name,node,dist_to_node_m,in_scope
+ghent_1.0km,ghent,23379006,Universitair Ziekenhuis Gent,240,488.06998095545003,True
+ghent_1.0km,ghent,48612721,AZ Jan Palfijn site Watersportbaan,187,207.47263691713923,True
+ghent_1.0km,ghent,48747081,A.Z. Sint-Lucas campus Sint-Lucas,136,105.8392380503013,True
+ghent_1.0km,ghent,125004971,AZ Maria Middelares,165,431.03554938369336,True
+ghent_1.0km,ghent,172129840,AZ Maria Middelares campus Sint-Jozef,401,138.08490430787785,True
+ghent_1.5km,ghent,23379006,Universitair Ziekenhuis Gent,271,488.06998095545003,True
+ghent_1.5km,ghent,48612721,AZ Jan Palfijn site Watersportbaan,212,207.47263691713923,True
+ghent_1.5km,ghent,48747081,A.Z. Sint-Lucas campus Sint-Lucas,154,105.8392380503013,True
+ghent_1.5km,ghent,125004971,AZ Maria Middelares,188,431.03554938369336,True
+ghent_1.5km,ghent,172129840,AZ Maria Middelares campus Sint-Jozef,448,138.08490430787785,True
+barcelona_1.5km,barcelona,34303722,Hospital de l'Esperit Sant,179,751.816202745503,True
+barcelona_1.5km,barcelona,37038432,Parc Sanitari Pere Virgili,100,259.7566547964118,True
+barcelona_1.5km,barcelona,123266981,Clínica Diagonal,73,663.4267801705079,True
+barcelona_1.5km,barcelona,141698379,Clínica Teknon,12,364.9437616446467,True
+barcelona_1.5km,barcelona,159368848,Hospital General de l'Hospitalet,123,491.56387307561715,True
+barcelona_1.5km,barcelona,237965791,Hospital de l'Esperança,78,144.42273888690667,True
+barcelona_1.5km,barcelona,248055112,Hospital Universitari de Bellvitge,182,381.9619113168814,True
+barcelona_1.5km,barcelona,383084749,Hospital Municipal de Badalona,168,1672.2919747973815,False
+barcelona_1.5km,barcelona,446633305,Hospital Sant Joan de Déu,73,38.90515606583918,True
+barcelona_1.5km,barcelona,475169856,Hospital de Sant Joan Despí Moisès Broggi,45,123.37591641438168,True
+barcelona_1.5km,barcelona,649274937,Hospital Casa Maternitat,51,423.35795267684597,True
+barcelona_1.5km,barcelona,658399548,Fremap,118,50.70406855139008,True
+barcelona_1.5km,barcelona,770659186,Hospital del Mar,71,267.169379498947,True
+barcelona_1.5km,barcelona,981640233,Hospital Universitari Vall d'Hebron,115,492.0749001191402,True
+barcelona_1.5km,barcelona,1173241319,Hospital Clínic,113,347.9406549600789,True
+barcelona_1.5km,barcelona,1203062231,HM Nou Delfos,100,73.09400917520405,True
+barcelona_1.5km,barcelona,1257926678,Hospital Universitari Germans Trias i Pujol,152,2647.1741776841463,False
+barcelona_1.5km,barcelona,1587545637,Hospital de Barcelona,89,321.9142717098632,True
+barcelona_1.5km,barcelona,21371286,Hospital Clínic (seu Plató),110,462.1608308695859,True
+lisbon_1.5km,lisbon,2030964791,Hospital do Mar,373,349.51177417351965,True
+lisbon_1.5km,lisbon,71570486,Hospital Cruz Vermelha,175,409.48116062617834,True
+lisbon_1.5km,lisbon,71571984,Hospital Santa Maria,607,259.41771347210914,True
+lisbon_1.5km,lisbon,97822055,Hospital de São José,228,240.96012133905845,True
+lisbon_1.5km,lisbon,107161879,Unisana Hospitais - Hospital de Almada,479,3486.2179853972484,False
+lisbon_1.5km,lisbon,113221513,"Centro Hospitalar Barreiro-Montijo, EPE - Hospital de Nossa Senhora do Rosário",466,8576.720896027216,False
+lisbon_1.5km,lisbon,115235575,Hospital São Francisco Xavier,86,544.9070569392757,True
+lisbon_1.5km,lisbon,144001459,Hospital de Santa Cruz,172,459.04156851470503,True
+lisbon_1.5km,lisbon,156449735,Hospital Garcia de Orta,414,2756.5733619029834,False
+lisbon_1.5km,lisbon,383387707,Hospital das Forças Armadas – Polo de Lisboa,464,185.31545140830352,True
+lisbon_1.5km,lisbon,467861629,Hospital Amadora-Sintra,369,1090.40340944677,True
+lisbon_1.5km,lisbon,510427026,Hospital Beatriz Ângelo,527,263.48009753279734,True
+lisbon_1.5km,lisbon,12683372,Hospital CUF Descobertas,618,67.33914075091788,True
+amsterdam_1.5km,amsterdam,2895408123,Zaans Medisch Centrum,303,3936.250279932218,False
+amsterdam_1.5km,amsterdam,11575103,Amsterdam UMC locatie AMC,176,728.6045901724168,True
+amsterdam_1.5km,amsterdam,26989989,"OLVG, locatie Oost",924,181.07232664974637,True
+amsterdam_1.5km,amsterdam,37379077,BovenIJ Ziekenhuis,499,652.1605479690219,True
+berlin_1.5km,berlin,4610129,Jüdisches Krankenhaus Berlin,242,407.75534587540943,True
+berlin_1.5km,berlin,4637750,DRK Kliniken Berlin Mitte,242,231.06073349039036,True
+berlin_1.5km,berlin,4750929,Charité Campus Virchow Klinikum,1263,63.70784692801282,True
+berlin_1.5km,berlin,4765926,Vivantes Humboldt-Klinikum,585,659.3486619813882,True
+berlin_1.5km,berlin,24931203,Bundeswehrkrankenhaus Berlin,38,167.76835593264724,True
+berlin_1.5km,berlin,26775078,Gemeinschaftskrankenhaus Havelhöhe,1553,3684.6545859374314,False
+berlin_1.5km,berlin,30631242,Helios Klinikum Emil von Behring,1149,455.1686694435147,True
+berlin_1.5km,berlin,31284439,Krankenhaus Waldfriede,340,216.33461508113217,True
+berlin_1.5km,berlin,32204608,DRK Kliniken Berlin - Köpenick,1323,768.0761470554526,True
+berlin_1.5km,berlin,32424425,Auguste-Viktoria-Klinikum,574,465.86547576204356,True
+berlin_1.5km,berlin,49184262,Dominikus-Krankenhaus,1362,3552.713693559666,False
+berlin_1.5km,berlin,53038853,DRK Kliniken Berlin Westend,393,207.32361516114742,True
+berlin_1.5km,berlin,69869582,Krankenhaus Hedwigshöhe,958,2668.4154800324013,False
+berlin_1.5km,berlin,119398219,Sankt Gertrauden-Krankenhaus,152,155.70801165557265,True
+berlin_1.5km,berlin,132056990,Martin-Luther-Krankenhaus,436,98.52432106755491,True
+berlin_1.5km,berlin,138150297,Vivantes Klinikum - Neukölln,1374,366.5896302057488,True
+berlin_1.5km,berlin,158262343,Unfallkrankenhaus Berlin,786,246.7694618781006,True
+berlin_1.5km,berlin,160806223,Vivantes Klinikum Kaulsdorf,50,623.563533074574,True
+berlin_1.5km,berlin,168967363,St. Joseph Krankenhaus,535,622.2125107836874,True
+berlin_1.5km,berlin,188899872,HELIOS Klinikum Berlin Buch,286,7127.420731438597,False
+berlin_1.5km,berlin,305989452,Vivantes Klinikum am Urban,511,111.13942942195284,True
+berlin_1.5km,berlin,380400580,Evangelisches Krankenhaus Hubertus,357,884.7475899348744,True
+berlin_1.5km,berlin,567540939,Alexianer St. Joseph Krankenhaus Berlin-Weißensee,1527,288.66292587592983,True
+berlin_1.5km,berlin,583306346,Campus Charité Mitte,670,141.53213464446833,True
+berlin_1.5km,berlin,640582918,Krankenhaus Bethel,259,81.52286392864129,True
+berlin_1.5km,berlin,660951731,Sankt-Marien-Krankenhaus,1057,427.41773181345536,True
+berlin_1.5km,berlin,700483283,Klinikum im Friedrichshain,901,137.52626475937407,True
+berlin_1.5km,berlin,1524607991,St. Gertrauden - Alexianer Berlin Gertrauden Standort Charlottenburg,1253,60.01720365570624,True
+berlin_1.5km,berlin,7715945,Franziskus-Krankenhaus Berlin,1106,94.59875054092026,True
+berlin_1.5km,berlin,16389059,Evangelisches Krankenhaus Königin Elisabeth Herzberge,145,794.9612800101521,True
+berlin_1.5km,berlin,17381892,Charité – Campus Benjamin Franklin,93,358.7469301646515,True

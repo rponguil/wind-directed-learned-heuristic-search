@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Training/benchmark caches (regenerable; see README)
+*_checkpoint.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# LaTeX build artefacts (the manuscript is not part of this repository)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+
+# Manuscript and planning documents never enter this repository
+manuscript/
+PAPER*.md
+DRAFT*.md
+VENUE*.md

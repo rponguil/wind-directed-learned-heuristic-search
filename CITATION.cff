@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated article."
+title: "Code and processed data for: Calibrating learned search heuristics for emergency drone routing under wind and city shift"
+authors:
+  - given-names: Ronald
+    family-names: Ponguillo-Intriago
+    orcid: "https://orcid.org/0000-0002-7554-8367"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/rponguil/wind-directed-learned-heuristic-search"
+abstract: >-
+  Drone routing between EV charging stations of five European cities on wind-directed graphs.
+  Two graph-attention heuristics for A* (point and Gaussian heads) are calibrated by split conformal
+  prediction per node, per query and per goal, transferred or recalibrated across cities and wind
+  speeds, and searched with node reopening.
+preferred-citation:
+  type: article
+  title: "Calibrating learned search heuristics for emergency drone routing under wind and city shift"
+  authors:
+  - given-names: Ronald
+    family-names: Ponguillo-Intriago
+    orcid: "https://orcid.org/0000-0002-7554-8367"
+  journal: "Transportation Research Part C: Emerging Technologies"
+  year: 2026
+  notes: "Under review."
