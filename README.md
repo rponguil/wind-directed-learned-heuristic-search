@@ -1,10 +1,10 @@
-# Calibrated learned heuristics for A* drone routing on wind-directed graphs
+# Calibrating learned search heuristics for emergency drone routing under wind and city shift
 
 Code and processed data for the manuscript submitted to *Transportation Research Part C: Emerging Technologies* (Elsevier).
 
-A drone flies between EV charging stations of five European cities. Wind makes each leg's flight time depend on its direction, so the routing graph is directed. A graph-attention network predicts, for every node, the ratio between the true cost-to-go and an admissible wind lower bound. A split-conformal factor calibrates that prediction so that the heuristic overestimates at only a controlled share of nodes, and A\* with node reopening searches with it. The factor is recalibrated on each new city and wind speed.
+A drone flies between EV charging stations of five European cities. Wind makes each leg's flight time depend on its direction, so the routing graph is directed. A graph-attention network, with a point or a Gaussian output head, predicts for every node the ratio between the true cost-to-go and an admissible wind lower bound. The learned heuristic is calibrated by split-conformal prediction at three levels: per node, per query and per goal. With the query-level score, the calibrated constant bounds the share of queries for which A\* with node reopening returns a non-optimal route. The constants are recalibrated, without retraining, for each new city and wind speed.
 
-> **Status:** the manuscript is under review. This repository contains the code
+> **Status:** the manuscript has been submitted for review. This repository contains the code
 > and the processed results only; the manuscript sources and PDF are not included.
 
 ## Layout
